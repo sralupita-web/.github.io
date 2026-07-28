@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller de Costura Irma Gpe. — Confección, Reparación y Alta Costura en Culiacán</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Taller de costura con más de 10 años de experiencia en Culiacán, Sinaloa. Confección de vestidos de fiesta, arreglos de ropa, cortinas, almohadas y proyectos textiles a la medida. ¡Agenda tu cita por WhatsApp!">
+  <meta name="keywords" content="costurera en Culiacan, taller de costura, vestidos de fiesta a la medida, arreglos de ropa, dobladillos, confeccion de cortinas, Costurera Irma Gpe">
+  <meta name="author" content="Taller de Costura Irma Gpe.">
+  
+  <!-- OpenGraph para WhatsApp y Redes Sociales -->
+  <meta property="og:title" content="Taller de Costura Irma Gpe. — Confección y Arreglos a la Medida">
+  <meta property="og:description" content="Más de 10 años creando y personalizando prendas con la mejor calidad en Culiacán. Cotizaciones y citas por WhatsApp.">
+  <meta property="og:image" content="Logo.png">
+  <meta property="og:type" content="website">
+
+  <!-- Tailwind CSS por CDN CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Estilos Personalizados -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandRose: '#B86B77',
+            brandWine: '#6B2D39',
+            brandGold: '#D4AF37',
+            brandWarmBg: '#FDFBF7',
+            brandDark: '#2D2B2A',
+            brandWa: '#25D366'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#FDFBF7] text-[#2D2B2A] antialiased">
+
+  <!-- ==========================================
+       HEADER & NAVEGACIÓN
+       ========================================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-stone-200/80 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Logo y Marca -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-14 h-14 rounded-full p-1 bg-white border-2 border-[#B86B77]/30 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform overflow-hidden">
+          <img src="Logo.png" alt="Logo Costurera Irma Gpe." class="w-full h-full object-contain" onerror="this.src='assets/images/logo.png'">
+        </div>
+        <div>
+          <span class="block font-serif font-bold text-lg sm:text-xl text-[#6B2D39] leading-none">Costurera Irma Gpe.</span>
+          <span class="text-[11px] tracking-wider uppercase font-semibold text-[#B86B77]">Taller de Costura • Sra. Lupita</span>
+        </div>
+      </a>
+
+      <!-- Menú Desktop -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-700">
+        <a href="#inicio" class="hover:text-[#6B2D39] transition">Inicio</a>
+        <a href="#acerca" class="hover:text-[#6B2D39] transition">Nosotros</a>
+        <a href="#servicios" class="hover:text-[#6B2D39] transition">Servicios</a>
+        <a href="#galeria" class="hover:text-[#6B2D39] transition">Trabajos & Portafolio</a>
+        <a href="#contacto" class="hover:text-[#6B2D39] transition">Ubicación</a>
+      </nav>
+
+      <!-- Botón de Acción Header -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="tel:6676249688" class="px-4 py-2 text-xs font-semibold text-[#6B2D39] bg-[#F8F4EF] hover:bg-stone-200 rounded-full transition flex items-center gap-1.5 border border-[#B86B77]/20">
+          <i data-lucide="phone" class="w-3.5 h-3.5"></i> 667 624 9688
+        </a>
+        <a href="#agendamiento" class="btn-gold-shine px-5 py-2.5 bg-[#6B2D39] hover:bg-[#52202A] text-white rounded-full text-xs font-bold shadow-md hover:shadow-lg transition flex items-center gap-2">
+          <i data-lucide="calendar" class="w-4 h-4"></i> Agendar Cita
+        </a>
+      </div>
+
+      <!-- Menú Hamburguesa Móvil -->
+      <button id="mobileMenuBtn" class="md:hidden p-2 text-stone-700 hover:text-[#6B2D39] focus:outline-none">
+        <i data-lucide="menu" class="w-7 h-7"></i>
+      </button>
+    </div>
+
+    <!-- Navegación Móvil Desplegable -->
+    <div id="mobileNav" class="hidden md:hidden bg-white border-b border-stone-200 px-4 pt-3 pb-6 space-y-3">
+      <a href="#inicio" class="block py-2 text-stone-700 font-medium hover:text-[#6B2D39]">Inicio</a>
+      <a href="#acerca" class="block py-2 text-stone-700 font-medium hover:text-[#6B2D39]">Nosotros</a>
+      <a href="#servicios" class="block py-2 text-stone-700 font-medium hover:text-[#6B2D39]">Servicios</a>
+      <a href="#galeria" class="block py-2 text-stone-700 font-medium hover:text-[#6B2D39]">Trabajos & Portafolio</a>
+      <a href="#agendamiento" class="block py-2 text-stone-700 font-medium hover:text-[#6B2D39]">Agendar Cita</a>
+      <a href="#contacto" class="block py-2 text-stone-700 font-medium hover:text-[#6B2D39]">Contacto y Ubicación</a>
+      <div class="pt-2 flex flex-col gap-2">
+        <a href="#agendamiento" class="w-full py-2.5 bg-[#6B2D39] text-white text-center rounded-xl font-bold text-sm">
+          Agendar Cita de Prueba
+        </a>
+        <a href="https://wa.me/526676249688" target="_blank" class="w-full py-2.5 bg-[#25D366] text-white text-center rounded-xl font-bold text-sm flex items-center justify-center gap-2">
+          <i data-lucide="message-circle" class="w-4 h-4"></i> Enviar WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section id="inicio" class="relative overflow-hidden py-16 lg:py-24 bg-gradient-to-b from-[#F8F4EF] via-[#FDFBF7] to-white">
+    <!-- Adornos de fondo -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#B86B77]/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-1/2 -left-24 w-80 h-80 bg-[#D4AF37]/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Texto Hero -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#B86B77]/15 text-[#6B2D39] text-xs font-semibold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-[#6B2D39] animate-ping"></span>
+            <i data-lucide="award" class="w-4 h-4 text-[#D4AF37]"></i> Más de 10 Años de Experiencia en Culiacán
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#2D2B2A] leading-tight">
+            Confección, Alta Costura y <span class="text-[#B86B77] italic font-normal">Detalles Únicos</span> a tu Medida
+          </h1>
+
+          <p class="text-stone-600 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Damos vida a tus prendas soñadas y perfeccionamos tu guardarropa. Especialistas en confección de vestidos de fiesta, arreglos finos, entallado impecable y artículos textiles personalizados para el hogar.
+          </p>
+
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#agendamiento" class="btn-gold-shine w-full sm:w-auto px-8 py-4 bg-[#6B2D39] hover:bg-[#52202A] text-white rounded-2xl font-bold shadow-xl shadow-[#6B2D39]/20 hover:scale-105 transition-all text-center flex items-center justify-center gap-3">
+              <i data-lucide="calendar-check" class="w-5 h-5"></i> Agendar Cita de Prueba
+            </a>
+
+            <a href="https://wa.me/526676249688?text=Hola%20Sra.%20Lupita,%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n" target="_blank" class="w-full sm:w-auto px-7 py-4 bg-[#25D366] hover:bg-emerald-600 text-white rounded-2xl font-bold shadow-lg shadow-emerald-500/20 hover:scale-105 transition-all text-center flex items-center justify-center gap-2">
+              <i data-lucide="message-circle" class="w-5 h-5"></i> Cotizar por WhatsApp
+            </a>
+          </div>
+
+          <!-- Métricas Destacadas -->
+          <div class="pt-8 border-t border-stone-200/80 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <span class="block font-serif font-bold text-2xl sm:text-3xl text-[#6B2D39]">+<span class="counter-val" data-target="10">10</span></span>
+              <span class="text-xs text-stone-500 font-medium">Años de Trayectoria</span>
+            </div>
+            <div>
+              <span class="block font-serif font-bold text-2xl sm:text-3xl text-[#B86B77]">+<span class="counter-val" data-target="1000">1000</span></span>
+              <span class="text-xs text-stone-500 font-medium">Prendas Confeccionadas</span>
+            </div>
+            <div>
+              <span class="block font-serif font-bold text-2xl sm:text-3xl text-[#D4AF37]">100%</span>
+              <span class="text-xs text-stone-500 font-medium">Trabajo Garantizado</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta Visual / Ilustración -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Marco decorativo -->
+            <div class="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-[#6B2D39] via-[#B86B77] to-[#D4AF37] opacity-20 blur-lg transform rotate-2"></div>
+            
+            <div class="relative bg-white rounded-3xl p-6 sm:p-8 shadow-2xl border border-stone-100 space-y-6">
+              
+              <!-- Encabezado de la tarjeta con Logo -->
+              <div class="flex items-center gap-4 pb-4 border-b border-stone-100">
+                <div class="w-16 h-16 rounded-full bg-white p-1.5 shadow-md border-2 border-[#B86B77]/30 flex items-center justify-center overflow-hidden flex-shrink-0">
+                  <img src="Logo.png" alt="Costurera Irma Gpe." class="w-full h-full object-contain">
+                </div>
+                <div>
+                  <h3 class="font-serif font-bold text-lg text-[#6B2D39]">Costurera Irma Gpe.</h3>
+                  <p class="text-xs text-stone-500 flex items-center gap-1 mt-0.5">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#B86B77]"></i> Culiacán Rosales, Sinaloa
+                  </p>
+                </div>
+              </div>
+
+              <!-- Lista de servicios destacados rápidas -->
+              <div class="space-y-3">
+                <div class="flex items-start gap-3 p-3 rounded-xl bg-[#F8F4EF]/80 hover:bg-[#F8F4EF] transition">
+                  <div class="p-2 bg-[#6B2D39] text-white rounded-lg shadow-sm">
+                    <i data-lucide="scissors" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-[#2D2B2A]">Confección y Ajustes a Medida</h4>
+                    <p class="text-[11px] text-stone-500">Vestidos, sacos, faldas y pantalón perfecto.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3 p-3 rounded-xl bg-[#F8F4EF]/80 hover:bg-[#F8F4EF] transition">
+                  <div class="p-2 bg-[#B86B77] text-white rounded-lg shadow-sm">
+                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-[#2D2B2A]">Vestidos de Fiesta y Eventos</h4>
+                    <p class="text-[11px] text-stone-500">Diseños personalizados para ocasiones especiales.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3 p-3 rounded-xl bg-[#F8F4EF]/80 hover:bg-[#F8F4EF] transition">
+                  <div class="p-2 bg-[#D4AF37] text-white rounded-lg shadow-sm">
+                    <i data-lucide="home" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-[#2D2B2A]">Textiles para el Hogar</h4>
+                    <p class="text-[11px] text-stone-500">Cortinas, almohadas, sábanas y edredones.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Testimonio / Sello de confianza -->
+              <div class="p-4 rounded-2xl bg-gradient-to-r from-[#6B2D39] to-[#803544] text-white flex items-center justify-between shadow-md">
+                <div>
+                  <span class="block text-[10px] uppercase font-bold text-amber-200 tracking-wider">Compromiso de Calidad</span>
+                  <span class="text-xs font-medium">Proyectos 100% Personalizados</span>
+                </div>
+                <div class="text-right">
+                  <span class="block font-serif font-bold text-sm text-amber-300">Precios Accesibles</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       SECCIÓN ACERCA DE DOÑA IRMA
+       ========================================== -->
+  <section id="acerca" class="py-20 bg-white border-y border-stone-200/60 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Ilustración / Tarjeta Lateral -->
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <div class="relative bg-[#F8F4EF] rounded-3xl p-8 border border-[#B86B77]/20 shadow-xl overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-[#B86B77]/10 rounded-bl-full pointer-events-none"></div>
+            
+            <div class="text-center space-y-4">
+              <div class="w-32 h-32 mx-auto rounded-full p-2 bg-white border-2 border-[#B86B77]/30 shadow-lg flex items-center justify-center overflow-hidden">
+                <img src="Logo.png" alt="Costurera Irma Gpe. - Sra. Lupita" class="w-full h-full object-contain">
+              </div>
+              
+              <div>
+                <h3 class="font-serif font-bold text-2xl text-[#6B2D39]">Sra. Lupita</h3>
+                <p class="text-xs font-semibold text-[#B86B77] uppercase tracking-wider mt-1">Confección, Diseño & Patronaje</p>
+              </div>
+
+              <blockquote class="text-stone-600 text-sm italic leading-relaxed px-2">
+                "Cada prenda cuenta una historia. Mi compromiso es brindarte un trabajo pulcro, ajustado exactamente a tus medidas y con los mejores acabados para que lucir tus prendas sea un placer."
+              </blockquote>
+
+              <div class="pt-4 border-t border-stone-200 flex justify-center gap-6 text-xs text-stone-500">
+                <span class="flex items-center gap-1"><i data-lucide="check-circle" class="w-4 h-4 text-[#B86B77]"></i> Alta Precisión</span>
+                <span class="flex items-center gap-1"><i data-lucide="check-circle" class="w-4 h-4 text-[#B86B77]"></i> Trato Cercano</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Texto Historia y Valores -->
+        <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#B86B77]">Sobre el Taller</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-[#2D2B2A]">
+            Más de 10 años vistiendo historias y transformando ideas en tela
+          </h2>
+
+          <p class="text-stone-600 leading-relaxed text-base">
+            Soy una costurera con <strong>más de 10 años de experiencia</strong> apasionada por la confección, reparación y personalización de prendas de vestir de todo tipo. Mi labor va desde el diseño y confección de trajes y vestidos exclusivos, hasta la creación de artículos textiles para vestir tu hogar, como cortinas elegantes, sábanas, almohadas y cojines decorativos.
+          </p>
+
+          <p class="text-stone-600 leading-relaxed text-base">
+            En el <strong>Taller de Costura Irma Gpe.</strong> entendemos que cada cuerpo y cada hogar es único. Por eso, mi compromiso es brindarte proyectos totalmente personalizados de alta calidad a precios accesibles, cuidando cada costura y detalle como si fuera para mi propia familia.
+          </p>
+
+          <!-- Tarjetas de Garantía -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+            <div class="p-4 rounded-2xl bg-[#F8F4EF] border border-stone-200/80">
+              <i data-lucide="sparkles" class="w-6 h-6 text-[#6B2D39] mb-2"></i>
+              <h4 class="font-bold text-sm text-[#2D2B2A]">Acabados de Alta Calidad</h4>
+              <p class="text-xs text-stone-500 mt-1">Costuras reforzadas, bastillas invisibles y cierres perfectamente colocados.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#F8F4EF] border border-stone-200/80">
+              <i data-lucide="dollar-sign" class="w-6 h-6 text-[#D4AF37] mb-2"></i>
+              <h4 class="font-bold text-sm text-[#2D2B2A]">Precios Justos y Accesibles</h4>
+              <p class="text-xs text-stone-500 mt-1">Cotizaciones transparentes sin costos ocultos antes de iniciar el trabajo.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       SERVICIOS DETALLADOS
+       ========================================== -->
+  <section id="servicios" class="py-20 bg-[#FDFBF7]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#B86B77]">Especialidades</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-[#2D2B2A]">
+          Servicios de Costura & Confección
+        </h2>
+        <p class="text-stone-600 text-sm sm:text-base">
+          Ofrecemos soluciones integrales de sastrería, alta costura y confección textil para damas, caballeros y el hogar.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Servicio 1: Vestidos y Gala -->
+        <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200/80 flex flex-col justify-between group">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-[#B86B77]/10 text-[#B86B77] group-hover:bg-[#6B2D39] group-hover:text-white transition-colors flex items-center justify-center">
+              <i data-lucide="sparkles" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-[#2D2B2A]">Vestidos & Gala</h3>
+            <p class="text-stone-600 text-xs leading-relaxed">
+              Diseño y confección desde cero para vestidos de fiesta, graduaciones y eventos especiales. Ajustes exactos para que brilles.
+            </p>
+            <ul class="space-y-2 text-xs text-stone-500 pt-2">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#B86B77]"></i> Confección a la medida</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#B86B77]"></i> Ajustes de talle y escote</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#B86B77]"></i> Colocación de varillas y corset</li>
+            </ul>
+          </div>
+          <button onclick="quickQuoteWhatsApp('Vestidos de Fiesta')" class="mt-6 w-full py-2.5 bg-[#F8F4EF] hover:bg-[#6B2D39] text-[#6B2D39] hover:text-white rounded-xl text-xs font-bold transition text-center">
+            Cotizar Vestido
+          </button>
+        </div>
+
+        <!-- Servicio 2: Reparaciones y Ajustes -->
+        <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200/80 flex flex-col justify-between group">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-[#6B2D39]/10 text-[#6B2D39] group-hover:bg-[#6B2D39] group-hover:text-white transition-colors flex items-center justify-center">
+              <i data-lucide="scissors" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-[#2D2B2A]">Reparaciones & Ajustes</h3>
+            <p class="text-stone-600 text-xs leading-relaxed">
+              Renueva la ropa de tu clóset. Dobladillos invisibles, cambio de cierres, ajuste de cintura, mangas, reducciones y cambio de botones.
+            </p>
+            <ul class="space-y-2 text-xs text-stone-500 pt-2">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#6B2D39]"></i> Bastillas originales y jeans</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#6B2D39]"></i> Entallado de pantalones y sacos</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#6B2D39]"></i> Cambio de cierres e invisibles</li>
+            </ul>
+          </div>
+          <button onclick="quickQuoteWhatsApp('Arreglos de Ropa')" class="mt-6 w-full py-2.5 bg-[#F8F4EF] hover:bg-[#6B2D39] text-[#6B2D39] hover:text-white rounded-xl text-xs font-bold transition text-center">
+            Cotizar Arreglo
+          </button>
+        </div>
+
+        <!-- Servicio 3: Textiles para el Hogar -->
+        <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200/80 flex flex-col justify-between group">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-[#D4AF37]/10 text-[#D4AF37] group-hover:bg-[#6B2D39] group-hover:text-white transition-colors flex items-center justify-center">
+              <i data-lucide="home" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-[#2D2B2A]">Textiles del Hogar</h3>
+            <p class="text-stone-600 text-xs leading-relaxed">
+              Decoración y confección para darle estilo a tu casa. Cortinas a la medida exactas, almohadas decorativas, fundas y sábanas.
+            </p>
+            <ul class="space-y-2 text-xs text-stone-500 pt-2">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#D4AF37]"></i> Cortinas blackout y traslúcidas</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#D4AF37]"></i> Cojines decorativos y fundas</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#D4AF37]"></i> Juego de sábanas a la medida</li>
+            </ul>
+          </div>
+          <button onclick="quickQuoteWhatsApp('Textiles del Hogar')" class="mt-6 w-full py-2.5 bg-[#F8F4EF] hover:bg-[#6B2D39] text-[#6B2D39] hover:text-white rounded-xl text-xs font-bold transition text-center">
+            Cotizar Cortinas/Hogar
+          </button>
+        </div>
+
+        <!-- Servicio 4: Confección a la Medida -->
+        <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-stone-200/80 flex flex-col justify-between group">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-[#B86B77]/10 text-[#B86B77] group-hover:bg-[#6B2D39] group-hover:text-white transition-colors flex items-center justify-center">
+              <i data-lucide="shirt" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-[#2D2B2A]">Diseño Personalizado</h3>
+            <p class="text-stone-600 text-xs leading-relaxed">
+              Traes la foto o el boceto de la prenda que viste y te gusta, y la confeccionamos con patrones adaptados exclusivamente a tus medidas.
+            </p>
+            <ul class="space-y-2 text-xs text-stone-500 pt-2">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#B86B77]"></i> Confección desde foto o muestra</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#B86B77]"></i> Pruebas intermedias de entalle</li>
+            </ul>
+          </div>
+          <button onclick="quickQuoteWhatsApp('Diseño Personalizado')" class="mt-6 w-full py-2.5 bg-[#F8F4EF] hover:bg-[#6B2D39] text-[#6B2D39] hover:text-white rounded-xl text-xs font-bold transition text-center">
+            Cotizar Idea / Foto
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       GALERÍA DE TRABAJOS Y PORTAFOLIO
+       ========================================== -->
+  <section id="galeria" class="py-20 bg-white border-t border-stone-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#B86B77]">Catálogo de Muestras</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-[#2D2B2A]">
+          Nuestros Trabajos Realizados
+        </h2>
+        <p class="text-stone-600 text-sm">
+          Explora algunas de las confecciones, vestidos y proyectos textiles que hemos creado con dedicación para nuestras clientas.
+        </p>
+      </div>
+
+      <!-- Filtros por Categoría -->
+      <div id="categoryFilters" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
+        <!-- Generado dinámicamente desde main.js / gallery-data.js -->
+      </div>
+
+      <!-- Grid de Muestras -->
+      <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Tarjetas dinámicas de trabajos renderizadas mediante JS -->
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       SISTEMA DE AGENDAMIENTO DE CITAS
+       ========================================== -->
+  <section id="agendamiento" class="py-20 bg-gradient-to-b from-[#F8F4EF] via-[#FDFBF7] to-white relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-2xl border border-stone-200 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-48 h-48 bg-[#B86B77]/10 rounded-bl-full pointer-events-none"></div>
+
+        <div class="text-center space-y-3 mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#B86B77] flex items-center justify-center gap-1">
+            <i data-lucide="calendar" class="w-4 h-4"></i> Atención Personalizada
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-[#6B2D39]">
+            Agendar Cita en el Taller
+          </h2>
+          <p class="text-stone-600 text-xs sm:text-sm max-w-lg mx-auto">
+            Selecciona la fecha y el tipo de servicio que necesitas. Te atenderemos personalmente para tomar tus medidas y revisar tus prendas.
+          </p>
+        </div>
+
+        <!-- Alerta de Confirmación -->
+        <div id="bookingSuccessAlert" class="hidden mb-6 p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-emerald-800 text-sm flex items-center gap-3">
+          <i data-lucide="check-circle" class="w-6 h-6 text-emerald-600 flex-shrink-0"></i>
+          <div>
+            <strong class="font-bold">¡Solicitud Generada!</strong>
+            <p class="text-xs text-emerald-700">Te redirigimos a WhatsApp para enviar la ficha de tu cita a la Sra. Lupita.</p>
+          </div>
+        </div>
+
+        <!-- Formulario de Agendamiento -->
+        <form id="bookingForm" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            
+            <div>
+              <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-2">Tu Nombre *</label>
+              <input type="text" id="bookingName" required placeholder="Ej. María López" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-[#6B2D39] focus:ring-2 focus:ring-[#6B2D39]/20 outline-none text-sm transition">
+            </div>
+
+            <div id="phoneContainer">
+              <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-2">Número de Teléfono / WhatsApp</label>
+              <input type="tel" id="bookingPhone" placeholder="Ej. 667 123 4567" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-[#6B2D39] focus:ring-2 focus:ring-[#6B2D39]/20 outline-none text-sm transition">
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-2">Tipo de Servicio Requerido *</label>
+              <select id="bookingService" required class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-[#6B2D39] focus:ring-2 focus:ring-[#6B2D39]/20 outline-none text-sm transition bg-white">
+                <option value="Confección de Vestido de Fiesta">Confección de Vestido de Fiesta / Gala</option>
+                <option value="Ajuste o Reparación de Ropa">Ajuste o Reparación de Ropa (Bastillas, Cierres)</option>
+                <option value="Cortinas o Textiles del Hogar">Cortinas, Almohadas o Textiles del Hogar</option>
+                <option value="Diseño Personalizado a la Medida">Diseño Personalizado a la Medida</option>
+                <option value="Consulta General / Asesoría">Consulta General / Asesoría</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-2">Fecha Deseada para la Cita *</label>
+              <input type="date" id="bookingDate" required class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-[#6B2D39] focus:ring-2 focus:ring-[#6B2D39]/20 outline-none text-sm transition bg-white">
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-2">Horario Preferido</label>
+              <select id="bookingTimeSlot" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-[#6B2D39] focus:ring-2 focus:ring-[#6B2D39]/20 outline-none text-sm transition bg-white">
+                <option value="Por la Mañana (9:00 AM - 1:00 PM)">Por la Mañana (9:00 AM - 1:00 PM)</option>
+                <option value="Por la Tarde (3:00 PM - 7:00 PM)">Por la Tarde (3:00 PM - 7:00 PM)</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-2">Detalles / Notas Adicionales</label>
+              <input type="text" id="bookingNotes" placeholder="Ej. Llevo la tela / Urge para graduación" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-[#6B2D39] focus:ring-2 focus:ring-[#6B2D39]/20 outline-none text-sm transition">
+            </div>
+          </div>
+
+          <div class="pt-4 text-center">
+            <button type="submit" class="btn-gold-shine w-full sm:w-auto px-10 py-4 bg-[#6B2D39] hover:bg-[#52202A] text-white rounded-2xl font-bold shadow-xl shadow-[#6B2D39]/20 hover:scale-105 transition-all flex items-center justify-center gap-3 mx-auto">
+              <i data-lucide="send" class="w-5 h-5"></i> Enviar Ficha de Cita a WhatsApp
+            </button>
+            <p class="text-[11px] text-stone-500 mt-3">Al presionar el botón se abrirá tu aplicación de WhatsApp con los datos formateados.</p>
+          </div>
+        </form>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       UBICACIÓN Y CONTACTO
+       ========================================== -->
+  <section id="contacto" class="py-20 bg-white border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Información de Dirección -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#B86B77]">Visítanos</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-[#2D2B2A]">
+            Ubicación y Contacto Directo
+          </h2>
+          <p class="text-stone-600 text-sm leading-relaxed">
+            Estamos ubicados en Culiacán, Sinaloa. Puedes llamarnos, enviarnos un mensaje por WhatsApp o acudir directamente a nuestro taller.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-[#F8F4EF] border border-stone-200/60">
+              <div class="p-3 bg-[#6B2D39] text-white rounded-xl shadow-sm">
+                <i data-lucide="map-pin" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-[#2D2B2A]">Dirección del Taller</h4>
+                <p class="text-xs text-stone-600 mt-1">C. Castizas 3195, Col. Cuauhtémoc, C.P. 80027 Culiacán Rosales, Sin.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-[#F8F4EF] border border-stone-200/60">
+              <div class="p-3 bg-[#25D366] text-white rounded-xl shadow-sm">
+                <i data-lucide="phone" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-[#2D2B2A]">Teléfono y WhatsApp</h4>
+                <a href="tel:6676249688" class="text-xs font-bold text-[#6B2D39] hover:underline block mt-1">667 624 9688</a>
+                <span class="text-[11px] text-stone-500">Atención rápida y cotizaciones instantáneas</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-[#F8F4EF] border border-stone-200/60">
+              <div class="p-3 bg-[#D4AF37] text-white rounded-xl shadow-sm">
+                <i data-lucide="clock" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-[#2D2B2A]">Horario de Atención</h4>
+                <p class="text-xs text-stone-600 mt-1">Lunes a Sábado: 9:00 AM – 7:00 PM</p>
+                <span class="text-[11px] text-stone-500">Previa cita recomendada para medición</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mapa / Botón de Navegación -->
+        <div class="lg:col-span-7">
+          <div class="bg-[#F8F4EF] rounded-3xl p-6 sm:p-8 border border-stone-200 text-center space-y-6 shadow-md">
+            <div class="w-16 h-16 bg-[#6B2D39] text-white rounded-2xl flex items-center justify-center mx-auto shadow-md">
+              <i data-lucide="navigation" class="w-8 h-8"></i>
+            </div>
+            <div>
+              <h3 class="font-serif font-bold text-2xl text-[#2D2B2A]">¿Cómo llegar al taller?</h3>
+              <p class="text-xs text-stone-600 mt-2 max-w-md mx-auto">
+                Haz clic en el siguiente botón para abrir la ubicación exacta de Sra. Lupita en Google Maps desde tu celular o computadora.
+              </p>
+            </div>
+
+            <a href="https://maps.app.goo.gl/fShLzjLhQNYTw3RX9" target="_blank" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#6B2D39] hover:bg-[#52202A] text-white rounded-2xl font-bold text-sm shadow-lg hover:scale-105 transition-all">
+              <i data-lucide="map" class="w-5 h-5"></i> Abrir en Google Maps
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="bg-[#2D2B2A] text-white py-12 border-t border-stone-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-stone-700">
+        
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-full bg-white p-1 border border-stone-600 flex items-center justify-center overflow-hidden flex-shrink-0">
+            <img src="Logo.png" alt="Logo Costurera Irma Gpe." class="w-full h-full object-contain">
+          </div>
+          <div>
+            <span class="font-serif font-bold text-lg text-amber-200 block leading-none">Costurera Irma Gpe.</span>
+            <span class="text-[11px] text-stone-400">Taller de Costura • Sra. Lupita</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-6 text-xs text-stone-300">
+          <a href="#inicio" class="hover:text-amber-200 transition">Inicio</a>
+          <a href="#acerca" class="hover:text-amber-200 transition">Nosotros</a>
+          <a href="#servicios" class="hover:text-amber-200 transition">Servicios</a>
+          <a href="#galeria" class="hover:text-amber-200 transition">Portafolio</a>
+          <a href="#agendamiento" class="hover:text-amber-200 transition">Agendar Cita</a>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-400 gap-4">
+        <p>© 2026 Costurera Irma Gpe. Todos los derechos reservados.</p>
+        <p class="flex items-center gap-1">
+          Hecho con <i data-lucide="heart" class="w-3.5 h-3.5 text-[#B86B77] fill-[#B86B77]"></i> para el Taller de Costura en Culiacán.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==========================================
+       BOTÓN FLOTANTE DE WHATSAPP
+       ========================================== -->
+  <div class="fixed bottom-6 right-6 z-50 flex items-center gap-3">
+    <!-- Tooltip explicativo -->
+    <div class="hidden sm:block bg-white text-[#2D2B2A] px-3.5 py-2 rounded-2xl shadow-xl text-xs font-bold border border-stone-200 animate-float">
+      ¿Necesitas una cotización? 🧵
+    </div>
+
+    <!-- Botón verde pulsante -->
+    <a 
+      href="https://wa.me/526676249688?text=Hola%20Sra.%20Lupita!%20Vi%20su%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20pedir%20una%20cotizaci%C3%B3n" 
+      target="_blank" 
+      class="w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform animate-whatsapp-pulse group"
+      title="Enviar mensaje por WhatsApp"
+    >
+      <i data-lucide="message-circle" class="w-7 h-7"></i>
+    </a>
+  </div>
+
+
+  <!-- ==========================================
+       SCRIPTS
+       ========================================== -->
+  <script src="assets/js/gallery-data.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Inicializar Lucide Icons
+    if (window.lucide) {
+      window.lucide.createIcons();
+    }
+  </script>
+</body>
+</html>
